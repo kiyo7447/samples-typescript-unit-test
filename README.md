@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [samples-web-frontend](https://github.com/kiyo7447/samples-web-frontend/tree/main/typescript-unit-test) に統合しました。今後の更新は統合先で行います。
+
 # TypeScript 単体テストのサンプル
 
 tsUnitを使った、TypeScriptの単体テストのサンプルです。
